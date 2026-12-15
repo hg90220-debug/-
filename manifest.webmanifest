@@ -1,1 +1,1 @@
-{"name":"うた練 · 日文歌曲練習室","short_name":"うた練","lang":"zh-Hant","start_url":"./","scope":"./","display":"standalone","background_color":"#f6f3ee","theme_color":"#f6f3ee","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{"name":"うた練 · 日文歌曲練習室","short_name":"うた練","lang":"zh-Hant","start_url":"./","scope":"./","display":"standalone","background_color":"#f6f3ee","theme_color":"#f6f3ee","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
